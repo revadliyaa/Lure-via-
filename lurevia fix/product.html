@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lurévia - Products</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Lurévia</h1>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html" >Product</a></li>
+                    <li><a href="product-detail.html">Detail Product</a></li>
+                    <li><a href="event.html">Event</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn"><i class="fas fa-shopping-bag"></i></button>
+                <button class="sign-up-btn">Sign Up</button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="product-detail.html">Detail Product</a></li>
+                <li><a href="event.html">Event</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+            <div class="mobile-actions">
+                <button class="sign-up-btn">Sign Up</button>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="product-page-hero">
+        <div class="container">
+            <h1>Product</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Product</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-listing">
+        <div class="container">
+            <div class="search-bar">
+                <input type="text" placeholder="Search..." class="search-input" id="searchInput">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            
+            <div class="product-grid-container">
+                <div class="product-filters">
+                    <h3>Filters</h3>
+                    
+                    <div class="filter-group">
+                        <h4>Prices</h4>
+                        <div class="price-options">
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="price" value="0-500000">
+                                <span class="checkmark"></span>
+                                Rp 0 - Rp 500,000
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="price" value="500000-1000000">
+                                <span class="checkmark"></span>
+                                Rp 500,000 - Rp 1,000,000
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="price" value="1000000-1500000">
+                                <span class="checkmark"></span>
+                                Rp 1,000,000 - Rp 1,500,000
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="price" value="1500000-2000000">
+                                <span class="checkmark"></span>
+                                Rp 1,500,000 - Rp 2,000,000
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="price" value="2000000-5000000">
+                                <span class="checkmark"></span>
+                                Rp 2,000,000 - Rp 5,000,000
+                            </label>
+                        </div>
+                    </div>
+           
+                    <div class="filter-group">
+                        <h4>Category</h4>
+                        <div class="category-options">
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="category" value="coats">
+                                <span class="checkmark"></span>
+                                Coats
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="category" value="dresses">
+                                <span class="checkmark"></span>
+                                Dresses
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="category" value="jackets">
+                                <span class="checkmark"></span>
+                                Jackets
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="category" value="sets">
+                                <span class="checkmark"></span>
+                                Sets
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="category" value="tops">
+                                <span class="checkmark"></span>
+                                Tops & T-Shirts
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                    
+                <div class="product-grid" id="productGrid">
+                    <div class="product-item" data-category="sets" data-price="750000" data-sizes="S,M">
+                        <div class="product-image">
+                            <img src="images/produk1.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3>Tweed Crop Top and Skirt Set</h3>
+                            <div class="product-price">Rp 750,000</div>
+                        </div>
+                    </div>
+               
+                    <div class="product-item" data-category="dresses" data-price="550000" data-sizes="S,M,L">
+                        <div class="product-image">
+                           <img src="images/1-1.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                            <div class="product-tag sold-out">Sold Out</div>
+                        </div>
+                        <div class="product-details">
+                            <h3>Light Blue Long Dress</h3>
+                            <div class="product-price">Rp 550,000</div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-item" data-category="dresses" data-price="1450000" data-sizes="S,M,L">
+                        <div class="product-image">
+                            <img src="images/1-2.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3>Light Green Midi Dress</h3>
+                            <div class="product-price">Rp 1,450,000</div>
+                        </div>
+                    </div>
+            
+                    <div class="product-item" data-category="tops" data-price="350000" data-sizes="S,M,L">
+                        <div class="product-image">
+                          <img src="images/1-3.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3>Vintage Graphic T-Shirt</h3>
+                            <div class="product-price">Rp 350,000</div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-item" data-category="dresses" data-price="845000" data-sizes="S,M,L">
+                        <div class="product-image">
+                          <img src="images/1-4.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3>Pink Puff Sleeve Formal Dress</h3>
+                            <div class="product-price">Rp 845,000</div>
+                        </div>
+                    </div>
+                
+                    <div class="product-item" data-category="sets" data-price="750000" data-sizes="S,M">
+                        <div class="product-image">
+                           <img src="images/1-5.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3>Yellow Tweed Jacket and Skirt Set</h3>
+                            <div class="product-price">Rp 750,000</div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-item" data-category="dresses" data-price="795000" data-sizes="S,M,L">
+                        <div class="product-image">
+                            <img src="images/1-6.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3>White Blouse with Tweed Dress</h3>
+                            <div class="product-price">Rp 795,000</div>
+                        </div>
+                    </div>
+               
+                    <div class="product-item" data-category="jackets" data-price="655000" data-sizes="S,M,L">
+                        <div class="product-image">
+                            <img src="images/1-7.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3>Wool Blend Cropped Jacket</h3>
+                            <div class="product-price">Rp 655,000</div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-item" data-category="tops" data-price="250000" data-sizes="S,M,L,XL">
+                        <div class="product-image">
+                         <img src="images/1-8.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                            <div class="product-tag sold-out">Sold Out</div>
+                        </div>
+                        <div class="product-details">
+                            <h3>Graphic Mt. Fuji T-Shirt</h3>
+                            <div class="product-price">Rp 250,000</div>
+                        </div>
+                    </div>
+
+                    <div class="product-item" data-category="jackets" data-price="750000" data-sizes="S,M,L">
+                        <div class="product-image">
+                           <img src="images/1-9.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3>Cropped Utility Jacket</h3>
+                            <div class="product-price">Rp 750,000</div>
+                        </div>
+                    </div>
+
+                    <div class="product-item" data-category="coats" data-price="1850000" data-sizes="S,M,L">
+                        <div class="product-image">
+                           <img src="images/10.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3>Double-breasted Wool Coat</h3>
+                            <div class="product-price">Rp 1,850,000</div>
+                        </div>
+                    </div>
+
+                    <div class="product-item" data-category="coats" data-price="1750000" data-sizes="S,M,L">
+                        <div class="product-image">
+                             <img src="images/11.png" height="400" width="300" >
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                                <button class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3>Belted Trench Coat</h3>
+                            <div class="product-price">Rp 1,750,000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h2 class="footer-logo">Lurévia</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed Dui Euismod Tempor Incididunt ut Labore Et Dolore Magna Aliqua.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>NAVIGATION</h3>
+                    <ul>
+                       <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="product-detail.html">Detail Product</a></li>
+                    <li><a href="event.html">Event</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>ABOUT US</h3>
+                    <ul>
+                          <p>Learn more about our producers, 
+view our sitemap, explore our FAQ section, 
+or check out our terms & conditions 
+for detailed information.</p>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>CUSTOMER SERVICES</h3>
+                    <ul>
+                        <p>Need help? Contact us for inquiries, 
+track your order, or get assistance with 
+product care and repair. You can also book an 
+appointment or review our shipping 
+& returns policies.</p>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2025 Lurévia. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/product.js"></script>
+</body>
+</html>

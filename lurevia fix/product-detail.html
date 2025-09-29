@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tweed Crop Top and Skirt Set - Lurévia</title>
+    <link rel="stylesheet" href="../css/product-detail.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Lurévia</h1>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="product-detail.html" class="active" >Detail Product</a></li>
+                    <li><a href="event.html">Event</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn"><i class="fas fa-shopping-bag"></i></button>
+                <button class="sign-up-btn">Sign Up</button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="product-detail.html " >Detail Product</a></li>
+                <li><a href="event.html">Event</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+            <div class="mobile-actions">
+                <button class="sign-up-btn">Sign Up</button>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="#">Product</a></li>
+                <li>Tweed Crop Top and Skirt Set</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-gallery">
+                <div class="product-thumbnails">
+                    <div class="thumbnail active" data-image="../images/placeholder.svg">
+                        <img src="images/produk1.png" alt="Tweed Set Thumbnail 1">
+                    </div>
+                    <div class="thumbnail" data-image="../images/placeholder.svg">
+                        <img src="images/produk2.png" alt="Tweed Set Thumbnail 2">
+                    </div>
+                    <div class="thumbnail" data-image="../images/placeholder.svg">
+                        <img src="images/produk3.png" alt="Tweed Set Thumbnail 3">
+                    </div>
+                    <div class="thumbnail" data-image="../images/placeholder.svg">
+                        <img src="images/produk4.png" alt="Tweed Set Thumbnail 4">
+                    </div>
+                    <div class="thumbnail" data-image="../images/placeholder.svg">
+                        <img src="images/produk5.png" alt="Tweed Set Thumbnail 5">
+                    </div>
+                </div>
+                <div class="main-image">
+                    <img id="mainImage" src="images/produk1.png" >
+                    <div class="image-zoom-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="product-info">
+                <div class="product-header">
+                    <h1>Tweed Crop Top and Skirt Set</h1>
+                    <button class="wishlist-btn" id="wishlistBtn">
+                        <i class="far fa-heart"></i>
+                    </button>
+                </div>
+                <div class="product-rating">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <span>(100)</span>
+                </div>
+                <div class="product-price">
+                    <div class="current-price">Rp720.000</div>
+                    <div class="original-price">Rp900.000</div>
+                    <div class="discount-badge">20% OFF</div>
+                </div>
+                
+                <div class="stock-info">
+                    <div class="stock-status">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Only <strong>9</strong> items left in stock!</span>
+                    </div>
+                    <div class="live-view">
+                        <i class="fas fa-eye"></i>
+                        <span>22 people are viewing this right now</span>
+                    </div>
+                </div>
+                
+                <div class="countdown-timer">
+                    <div class="timer-label">Hurry up! Sale ends in:</div>
+                    <div class="timer" id="saleTimer">
+                        <div class="timer-item">
+                            <span id="hours">00</span>
+                            <p>Hours</p>
+                        </div>
+                        <div class="timer-item">
+                            <span id="minutes">00</span>
+                            <p>Minutes</p>
+                        </div>
+                        <div class="timer-item">
+                            <span id="seconds">00</span>
+                            <p>Seconds</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-actions">
+                    <button class="add-to-cart-btn" id="addToCartBtn">
+                        <i class="fas fa-shopping-cart"></i>
+                        Add to Cart
+                    </button>
+                    <button class="buy-now-btn" id="buyNowBtn">Order Now</button>
+                </div>
+                
+                <div class="product-options">
+                    <div class="option-group size-group">
+                        <div class="size-options">
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                    </div>
+                    
+                    <div class="option-group">
+                        <h3>Quantity:</h3>
+                        <div class="quantity-selector">
+                            <button class="quantity-btn minus" id="decreaseQuantity">-</button>
+                            <input type="number" id="quantity" value="1" min="1" max="9">
+                            <button class="quantity-btn plus" id="increaseQuantity">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Product Description -->
+    <section class="product-description">
+        <div class="container">
+            <div class="description-tabs">
+                <button class="tab-btn active" data-tab="description">Description</button>
+            </div>
+            
+            <div class="tab-content active" id="description">
+                <div class="description-text">
+                    <p>Step out in style with the Tweed Crop Top and Skirt Set from Lurévia – the perfect blend of classic elegance and modern chic. Crafted from high-quality woven fabric, this set offers an effortless way to stay fashion-forward while maintaining sophistication.</p>
+                    
+                    <p>The crop top features a relaxed silhouette with a collared neckline, button-front closure, and short sleeves. The textured tweed fabric all beautifully showcases your silhouette, making it ideal for casual outings or semi-formal events like brunches or weekend gatherings.</p>
+                    
+                    <p>The matching mini skirt sits high on the waist with flattering proportions for a leg-lengthening effect. Both pieces are fully lined for comfort and feature subtle details that elevate the look.</p>
+                    
+                    <p>This versatile set can be worn together for a coordinated look, or mixed and matched with other pieces in your wardrobe for multiple styling options. Don't miss out on this must-have Tweed Crop Top and Skirt Set – get yours now and elevate your wardrobe with timeless style and comfort.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2>Related Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/related1.png" alt="Yellow Tweed Jacket and Skirt Set">
+                    </div>
+                    <div class="product-info">
+                        <h3>Yellow Tweed Jacket and Skirt Set</h3>
+                        <div class="product-price">
+                            <span>Rp 720.000</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/related2.png" alt="Wool Blend Cropped Jacket">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wool Blend Cropped Jacket</h3>
+                        <div class="product-price">
+                            <span>Rp 655.000</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/related3.png" alt="White Blouse with Tweed Dress">
+                      
+                    </div>
+                    <div class="product-info">
+                        <h3>White Blouse with Tweed Dress</h3>
+                        <div class="product-price">
+                            <span>Rp 720.000</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/related4.png" alt="Black Oversized Blazer">
+                    
+                    </div>
+                    <div class="product-info">
+                        <h3>Black Oversized Blazer</h3>
+                        <div class="product-price">
+                            <span>Rp 655.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-more">
+                <button class="view-more-btn">Show More</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h2 class="footer-logo">Lurévia</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed Dui Euismod Tempor Incididunt ut Labore Et Dolore Magna Aliqua.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>NAVIGATION</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="#">Produk</a></li>
+                        <li><a href="#">Detail Produk</a></li>
+                        <li><a href="../events/index.html">Event</a></li>
+                        <li><a href="../about/index.html">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>ABOUT US</h3>
+                    <ul>
+                        <li><a href="#">Learn More About Our Products</a></li>
+                        <li><a href="../about/index.html">Our Story</a></li>
+                        <li><a href="#">Check Out Our Terms & Conditions</a></li>
+                        <li><a href="#">Our Detailed Information</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>CUSTOMER SERVICES</h3>
+                    <ul>
+                        <li><a href="#">Need Help? Contact Us For Inquiries</a></li>
+                        <li><a href="#">Shipping Information</a></li>
+                        <li><a href="#">Product Care And Return You Can Also Book An Appointment To Review Our Shipping & Return Policies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2025 Lurévia. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+   
+    <script src="../js/product-detail.js"></script>
+</body>
+</html>

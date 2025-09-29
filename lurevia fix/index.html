@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lurévia - Modern Fashion</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Lurévia</h1>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="product-detail.html">Detail Product</a></li>
+                    <li><a href="event.html">Event</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn"><i class="fas fa-shopping-bag"></i></button>
+                <button class="sign-up-btn">Sign Up</button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-container">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="product-detail.html">Detail Product</a></li>
+                    <li><a href="event.html">Event</a></li>
+                    <li><a href="about.html">About Us</a></li>
+            </ul>
+            <div class="mobile-actions">
+                <button class="sign-up-btn">Sign Up</button>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>EXCLUSIVE <span>OFFER</span></h1>
+                <p>UP TO 50% OFF</p>
+                <button class="primary-btn">SHOP NOW</button>
+            </div>
+            <div class="hero-image">
+                <img src="images/1.png" alt="Fashion Model" height="600" width="500">
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section class="limited-offer" id="limited">
+        <div class="container">
+            <div class="offer-card">
+                <div class="offer-content">
+                    <h2>Limited Time Offer</h2>
+                    <p class="offer-highlight">30% OFF SPRING COLLECTION</p>
+                    <p>Shop now before it's too late!</p>
+                    <button class="primary-btn">SHOP NOW</button>
+                </div>
+                <div class="countdown">
+                    <div class="countdown-title">Hurry, Time is Running Out!</div>
+                    <div class="countdown-timer">
+                        <div class="timer-item">
+                            <span id="days">01</span>
+                            <p>Days</p>
+                        </div>
+                        <div class="timer-item">
+                            <span id="hours">06</span>
+                            <p>Hours</p>
+                        </div>
+                        <div class="timer-item">
+                            <span id="minutes">05</span>
+                            <p>Minutes</p>
+                        </div>
+                        <div class="timer-item">
+                            <span id="seconds">50</span>
+                            <p>Seconds</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="offer-images">
+                <div class="image-container">
+                   <img src="images/2.png" alt="Fashion Model" height="400" width="300"> alt="Spring Sale">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection-showcase" id="product">
+        <div class="container">
+            <div class="showcase-header">
+                <h2 class="section-title">Our Collections</h2>
+                <p class="section-subtitle">FROM SLEEK WHITES TO CHIC BLACKS, FIND YOUR PERFECT FIT.</p>
+            </div>
+            <div class="showcase-grid">
+                <div class="showcase-item large">
+                   <img src="images/3.png" alt="White Collection" height="600" width="400">
+                    <div class="item-overlay">
+                        <h3>White Collection</h3>
+                        <button class="outline-btn">View Collection</button>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <img src="images/5.png" alt="Black Collection" height="300" width="300">
+                    <div class="item-overlay">
+                        <h3>Black Collection</h3>
+                        <button class="outline-btn">View Collection</button>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <img src="images/6.png" alt="Casual Collection" height="300" width="300">
+                    <div class="item-overlay">
+                        <span class="tag">SALE</span>
+                        <h3>Casual Collection</h3>
+                        <button class="outline-btn">View Collection</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="new-arrivals" id="detail">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">New Arrivals</h2>
+                <p class="section-subtitle">Discover the newest additions to women's fashion! Browse through our curated collection of styles, accessories, and must-have items.</p>
+            </div>
+            <div class="category-filter">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="dresses">Dresses</button>
+                <button class="filter-btn" data-category="coats">Coats</button>
+                <button class="filter-btn" data-category="jackets">Jackets</button>
+                <button class="filter-btn" data-category="sets">Sets</button>
+                <button class="filter-btn" data-category="tops">Tops & T-Shirts</button>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-category="dresses">
+                    <div class="product-image">
+                        <img src="images/7.png" height="400" width="300" >
+                    </div>
+                    <div class="product-info">
+                        <h3>Beige Elegant Dress</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 1,429,500</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="dresses">
+                    <div class="product-image">
+                        <img src="images/8.png" height="400" width="300" >
+                    </div>
+                    <div class="product-info">
+                        <h3>Satin Long Dress</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 1,429,500</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="dresses">
+                    <div class="product-image">
+                        <img src="images/9.png" height="400" width="300" >
+                    </div>
+                    <div class="product-info">
+                        <h3>Satin Slip Dress</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 1,429,500</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="coats">
+                    <div class="product-image">
+                        <img src="images/10.png" height="400" width="300" >
+                    </div>
+                    <div class="product-info">
+                        <h3>Double-breasted Wool Coat</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.8) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 1,850,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="coats">
+                    <div class="product-image">
+                        <img src="images/11.png" height="400" width="300" >
+                    </div>
+                    <div class="product-info">
+                        <h3>Belted Trench Coat</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 1,750,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="coats">
+                    <div class="product-image">
+                        <img src="images/12.png" height="400" width="300" >
+                    </div>
+                    <div class="product-info">
+                        <h3>Oversized Wool Blend Coat</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 1,950,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="jackets">
+                    <div class="product-image">
+                        <img src="images/13.png" height="400" width="300" >
+                    </div>
+                    <div class="product-info">
+                        <h3>Leather Biker Jacket</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.7) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 2,250,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="jackets">
+                    <div class="product-image">
+                        <img src="images/14.png" height="400" width="300" >
+                    </div>
+                    <div class="product-info">
+                        <h3>Denim Jacket</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.6) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 1,250,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="jackets">
+                    <div class="product-image">
+                       <img src="images/14.png" height="400" width="300" >
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cropped Blazer</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 1,550,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="sets">
+                    <div class="product-image">
+                      <img src="images/15.png" height="400" width="300" >
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Linen Shirt and Pants Set</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.8) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 1,650,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="sets">
+                    <div class="product-image">
+                        <img src="images/16.png" height="400" width="300" >
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Knit Top and Skirt Set</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 1,350,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="sets">
+                    <div class="product-image">
+                        <img src="images/17.png" height="400" width="300" >
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Blazer and Pants Suit Set</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 2,150,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tops">
+                    <div class="product-image">
+                        <img src="images/18.png" height="400" width="300" >
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Silk Blouse</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.7) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 950,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="tops">
+                    <div class="product-image">
+                       <img src="images/19.png" height="400" width="300" >
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cashmere Sweater</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.6) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 1,250,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="tops">
+                    <div class="product-image">
+                       <img src="images/20.png" height="400" width="300" >
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Organic Cotton T-Shirt</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.8) Customer Reviews</span>
+                        </div>
+                        <div class="product-price">
+                            <span>IDR 450,000</span>
+                            <button class="shop-now-btn">SHOP NOW</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="view-more">
+                <button class="secondary-btn">View More</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-detail" id="product-detail">
+            <div class="product-features">
+                <div class="feature">
+                    <i class="fas fa-medal"></i>
+                    <h4>High Quality</h4>
+                    <p>Crafted from top materials</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Warranty Protection</h4>
+                    <p>Over 2 years</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h4>Free Shipping</h4>
+                    <p>Order over Rp 500.000</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <h4>24 / 7 Support</h4>
+                    <p>Dedicated support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Customer Testimonials</h2>
+                <p class="section-subtitle">See why our customers love us! Here's what they have to say about their experience.</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p>"This dress exceeded my expectations! The fabric is luxurious, and it fits like a glove. I feel so confident when I wear it. Highly recommended!"</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                             <img src="images/testi1.png" height="80" width="80" >
+                            </div>
+                            <div class="author-info">
+                                <h4>Ndoy Gemoy.</h4>
+                                <p>Professional DJ</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p>"Excellent brand! I love how versatile their pieces are. The quality is outstanding, and I always receive compliments when I wear their clothing."</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="images/testi2.png" height="80" width="80" >
+                            </div>
+                            <div class="author-info">
+                                <h4> Rayuy.</h4>
+                                <p>Marriage Psychologist</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h2 class="footer-logo">Lurévia</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed Dui Euismod Tempor Incididunt ut Labore Et Dolore Magna Aliqua.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>NAVIGATION</h3>
+                    <ul>
+                       <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="product-detail.html">Detail Product</a></li>
+                    <li><a href="event.html">Event</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>ABOUT US</h3>
+                    <ul>
+                          <p>Learn more about our producers, 
+view our sitemap, explore our FAQ section, 
+or check out our terms & conditions 
+for detailed information.</p>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>CUSTOMER SERVICES</h3>
+                    <ul>
+                        <p>Need help? Contact us for inquiries, 
+track your order, or get assistance with 
+product care and repair. You can also book an 
+appointment or review our shipping 
+& returns policies.</p>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2025 Lurévia. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

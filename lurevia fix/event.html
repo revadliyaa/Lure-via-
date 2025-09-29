@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - Lurévia</title>
+    <link rel="stylesheet" href="../css/style2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Lurévia</h1>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="product-detail.html">Detail Product</a></li>
+                    <li><a href="event.html" class="active">Event</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn"><i class="fas fa-shopping-bag"></i></button>
+                <button class="sign-up-btn">Sign Up</button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="product-detail.html">Detail Product</a></li>
+                <li><a href="event.html">Event</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+            <div class="mobile-actions">
+                <button class="sign-up-btn">Sign Up</button>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <main>
+        <div class="container">
+            <div class="page-header">
+                <h1>Model Casting Call</h1>
+                <p>Lurévia is looking for fresh faces to represent our brand. If you're passionate about fashion and between the ages of 18-30, we'd love to see you at our upcoming casting call.</p>
+            </div>
+
+            <section class="event-details">
+                <h2>Event Details</h2>
+                <div class="event-content">
+                    <div class="event-image">
+                        <img src="../images/model.png" alt="Summer Collection Showcase">
+                    </div>
+                    <div class="event-info">
+                        <h3>Summer Collection Showcase</h3>
+                        <p>We're looking for models to showcase our latest summer collection. Models should be comfortable walking the runway and posing for lookbooks.</p>
+                        
+                        <div class="event-details-grid">
+                            <div class="event-detail-item">
+                                <h4>Date & Time</h4>
+                                <p>June 15, 2025<br>10:00 AM - 4:00 PM</p>
+                            </div>
+                            
+                            <div class="event-detail-item">
+                                <h4>Location</h4>
+                                <p>Lurévia Studio<br>Jl. Fashion Boulevard No. 123, Jakarta</p>
+                            </div>
+                            
+                            <div class="event-detail-item">
+                                <h4>Requirements</h4>
+                                <ul>
+                                    <li>Age: 18-30 years</li>
+                                    <li>Height: Women (175cm - 185cm), Men (180cm - 190cm)</li>
+                                    <li>Professional demeanor and attitude</li>
+                                    <li>Portfolio (optional but recommended if you have one)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="model-registration">
+                <h2>Model Registration</h2>
+                <form id="registrationForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" name="firstName" placeholder="Enter your first name">
+                            <span class="error-message" id="firstNameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" name="lastName" placeholder="Enter your last name">
+                            <span class="error-message" id="lastNameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email address">
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="dob">Date of Birth</label>
+                            <input type="date" id="dob" name="dob">
+                            <span class="error-message" id="dobError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="gender">Gender</label>
+                            <select id="gender" name="gender">
+                                <option value="">Select gender</option>
+                                <option value="female">Female</option>
+                                <option value="male">Male</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="error-message" id="genderError"></span>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="experience">Modeling Experience</label>
+                            <textarea id="experience" name="experience" rows="4" placeholder="Please describe your modeling experience"></textarea>
+                            <span class="error-message" id="experienceError"></span>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="portfolio">Portfolio Link (Optional)</label>
+                            <input type="url" id="portfolio" name="portfolio" placeholder="Enter URL to your portfolio">
+                        </div>
+                        
+                        <div class="form-submit full-width">
+                            <button type="submit" class="primary-btn">Submit Application</button>
+                        </div>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+  <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h2 class="footer-logo">Lurévia</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed Dui Euismod Tempor Incididunt ut Labore Et Dolore Magna Aliqua.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>NAVIGATION</h3>
+                    <ul>
+                       <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="product-detail.html">Detail Product</a></li>
+                    <li><a href="event.html">Event</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>ABOUT US</h3>
+                    <ul>
+                          <p>Learn more about our producers, 
+view our sitemap, explore our FAQ section, 
+or check out our terms & conditions 
+for detailed information.</p>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>CUSTOMER SERVICES</h3>
+                    <ul>
+                        <p>Need help? Contact us for inquiries, 
+track your order, or get assistance with 
+product care and repair. You can also book an 
+appointment or review our shipping 
+& returns policies.</p>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2025 Lurévia. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script2.js"></script>
+</body>
+</html>

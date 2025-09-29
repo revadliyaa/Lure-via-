@@ -1,0 +1,108 @@
+/* Media Queries untuk Responsivitas */
+@media screen and (max-width: 1024px) {
+    .hero-text h1 {
+        font-size: 60px;
+    }
+    
+    .limited-offer .container {
+        grid-template-columns: 1fr;
+    }
+    
+    .product-features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .carousel-item {
+        flex: 0 0 calc(33.333% - 15px);
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .desktop-nav, .header-actions .icon-btn, .header-actions .sign-up-btn {
+        display: none;
+    }
+    
+    .menu-toggle {
+        display: block;
+    }
+    
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-text {
+        margin-bottom: 30px;
+    }
+    
+    .hero-text h1 {
+        font-size: 48px;
+    }
+    
+    .showcase-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .showcase-item.large {
+        height: 400px;
+    }
+    
+    .product-detail-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .carousel-item {
+        flex: 0 0 calc(50% - 15px);
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .hero-text h1 {
+        font-size: 36px;
+    }
+    
+    .countdown-timer {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .carousel-item {
+        flex: 0 0 100%;
+    }
+    
+    .product-actions-detail {
+        flex-wrap: wrap;
+    }
+    
+    .product-actions-detail .primary-btn,
+    .product-actions-detail .secondary-btn {
+        width: 100%;
+    }
+    
+    .product-features {
+        grid-template-columns: 1fr;
+    }
+    
+    .testimonial-author {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
